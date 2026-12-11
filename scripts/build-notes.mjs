@@ -63,6 +63,9 @@ for (const file of readdirSync(contentDir).sort()) {
     if (!data[field]) throw new Error(`${file}: missing "${field}"`);
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date)) throw new Error(`${file}: date must be YYYY-MM-DD`);
+  if (data.image && !/^\/[\w./-]+\.(jpg|jpeg|png)$/.test(data.image)) {
+    throw new Error(`${file}: image must be a site path to a .jpg or .png, e.g. /notes/<slug>/og.jpg`);
+  }
 
   notes.push({
     slug,
@@ -71,6 +74,7 @@ for (const file of readdirSync(contentDir).sort()) {
     summary: data.summary,
     date: data.date,
     tags: Array.isArray(data.tags) ? data.tags : [],
+    ...(data.image ? { image: data.image } : {}),
     readingTime: readingTime(body),
   });
   content[`${locale}/${slug}`] = marked.parse(body, { async: false });

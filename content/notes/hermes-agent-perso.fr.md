@@ -3,6 +3,7 @@ title: J’ai installé un agent chez moi. Son contexte aussi.
 summary: Mes notes Obsidian, synchronisées avec Forgejo, servent de contexte à Hermes, mon agent perso. L’agent et les notes sont chez moi ; le modèle d’IA, lui, ne l’est pas encore.
 date: 2026-12-14
 tags: [ia, agents, obsidian, forgejo]
+image: /notes/hermes-agent-perso/og.jpg
 published: true
 ---
 
@@ -14,6 +15,8 @@ C’est à partir de cette question que j’ai installé Hermes, mon agent perso
 
 Je précise tout de suite ce que « chez moi » veut dire. L’agent tourne sur mon installation, et mes notes restent dans des outils que j’héberge ou que je contrôle. **Le modèle d’IA que j’utilise aujourd’hui, lui, n’est pas local.** Je ne veux pas raconter que j’ai une IA entièrement hors ligne alors que ce n’est pas le cas. Cette distinction est justement au cœur du projet.
 
+![Mes notes dans Obsidian, synchronisées par Forgejo, et Hermes sont chez moi. Hermes s’adresse aujourd’hui à un modèle d’IA distant ; un modèle local pour certaines tâches est une piste pour plus tard.](/notes/hermes-agent-perso/schema-installation.svg)
+
 ## Je voulais partir de mes notes, pas d’une conversation vide
 
 J’utilise Obsidian pour garder la trace de mes projets. Ce sont des fichiers que je peux lire et modifier sans passer par l’interface d’un assistant IA. J’y retrouve des décisions, des idées abandonnées, des brouillons et des documents de référence.
@@ -21,6 +24,8 @@ J’utilise Obsidian pour garder la trace de mes projets. Ce sont des fichiers q
 Au départ, je voyais surtout ce vault comme ma propre mémoire. Puis je me suis rendu compte qu’il pouvait aussi servir de contexte à un agent. Si je lui demande où j’en suis sur un projet, il peut aller chercher les notes concernées au lieu de me demander de raconter l’histoire depuis le début.
 
 Il ne lit pas tous mes fichiers à chaque question. J’ai un index qui indique où chercher selon le sujet. L’agent trouve la note d’entrée, puis lit la partie qui répond à la demande. Ce n’est pas une mémoire magique : c’est une façon assez simple de ranger l’information pour pouvoir la retrouver.
+
+![Ma question, l’index du vault, la partie utile de la note, le modèle distant qui reçoit la question et ce contexte, une proposition que je peux vérifier, puis ma décision.](/notes/hermes-agent-perso/schema-question.svg)
 
 Cette organisation a une autre conséquence que j’apprécie : je peux vérifier sur quoi repose une réponse. Une note dit qu’un choix a été fait à une certaine date ? On peut retourner à cette note. Une ancienne conversation contient seulement une suggestion ? L’agent ne devrait pas me la présenter comme une décision que j’ai prise. Il peut se tromper, bien sûr, mais il dispose au moins des documents nécessaires pour faire la différence.
 

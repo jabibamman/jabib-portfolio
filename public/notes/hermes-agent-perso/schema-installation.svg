@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" width="640" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Mon installation aujourd’hui</title>
+  <desc id="d">Mes notes Obsidian, Forgejo et Hermes sont chez moi. Hermes envoie la demande et le contexte utile à un modèle d’IA distant. Un modèle local, pour certaines tâches, est une piste pour plus tard.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0a0a0a"/></marker>
+    <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3a3a3"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#0a0a0a}
+    .h{font-size:22px;font-weight:700}
+    .s{font-size:16px;fill:#525252}
+    .tag{font-size:14px;font-weight:700;letter-spacing:.08em;fill:#525252}
+    .box{fill:#fff;stroke:#0a0a0a;stroke-width:2}
+    .hl{fill:#eff6ff;stroke:#3b82f6;stroke-width:2.5}
+    .fut{fill:#fff;stroke:#a3a3a3;stroke-width:2;stroke-dasharray:7 6}
+    .ln{stroke:#0a0a0a;stroke-width:2;fill:none}
+  </style>
+  <rect width="640" height="720" fill="#fafafa"/>
+  <rect x="40" y="36" width="560" height="402" rx="18" fill="none" stroke="#a3a3a3" stroke-width="2" stroke-dasharray="8 7"/>
+  <rect x="62" y="24" width="104" height="24" fill="#fafafa"/>
+  <text x="72" y="42" class="tag">CHEZ MOI</text>
+
+  <rect x="100" y="70" width="440" height="80" rx="12" class="box"/>
+  <text x="320" y="104" text-anchor="middle" class="h">Mes notes</text>
+  <text x="320" y="130" text-anchor="middle" class="s">Obsidian, des fichiers que je peux relire</text>
+  <path d="M320 150V186" class="ln" marker-end="url(#a)"/>
+
+  <rect x="100" y="190" width="440" height="80" rx="12" class="box"/>
+  <text x="320" y="224" text-anchor="middle" class="h">Forgejo</text>
+  <text x="320" y="250" text-anchor="middle" class="s">historique Git et synchronisation</text>
+  <path d="M320 270V306" class="ln" marker-end="url(#a)"/>
+
+  <rect x="100" y="310" width="440" height="88" rx="12" class="hl"/>
+  <text x="320" y="346" text-anchor="middle" class="h">Hermes, mon agent</text>
+  <text x="320" y="372" text-anchor="middle" class="s">retrouve les notes utiles à la demande</text>
+
+  <path d="M220 398V500" class="ln" marker-end="url(#a)"/>
+  <path d="M420 398V500" stroke="#a3a3a3" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#am)"/>
+
+  <rect x="60" y="504" width="250" height="96" rx="12" class="box"/>
+  <text x="185" y="542" text-anchor="middle" class="h">Modèle distant</text>
+  <text x="185" y="568" text-anchor="middle" class="s">aujourd’hui</text>
+
+  <rect x="330" y="504" width="250" height="96" rx="12" class="fut"/>
+  <text x="455" y="542" text-anchor="middle" class="h" style="fill:#525252">Modèle local</text>
+  <text x="455" y="568" text-anchor="middle" class="s">plus tard, pour certaines tâches</text>
+
+  <text x="320" y="664" text-anchor="middle" style="font-size:19px;font-style:italic;fill:#0a0a0a">L’agent est chez moi. Le modèle ne l’est pas encore.</text>
+</svg>

@@ -61,6 +61,13 @@ export class NoteDetailComponent {
     this.meta.updateTag({ property: 'og:title', content: pageTitle });
     this.meta.updateTag({ property: 'og:description', content: note.summary });
     this.meta.updateTag({ property: 'og:type', content: 'article' });
+    if (note.image) {
+      const image = `https://jabib.dev${note.image}`;
+      this.meta.updateTag({ property: 'og:image', content: image });
+      this.meta.updateTag({ property: 'og:image:width', content: '1200' });
+      this.meta.updateTag({ property: 'og:image:height', content: '627' });
+      this.meta.updateTag({ property: 'twitter:image', content: image });
+    }
     this.updateLinks(note);
   }
 
