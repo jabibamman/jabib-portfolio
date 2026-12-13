@@ -25,7 +25,7 @@ Au départ, je voyais surtout ce vault comme ma propre mémoire. Puis je me suis
 
 Il ne lit pas tous mes fichiers à chaque question. J’ai un index qui indique où chercher selon le sujet. L’agent trouve la note d’entrée, puis lit la partie qui répond à la demande. Ce n’est pas une mémoire magique : c’est une façon assez simple de ranger l’information pour pouvoir la retrouver.
 
-![Ma question, l’index du vault, la partie utile de la note, le modèle distant qui reçoit la question et ce contexte, une proposition que je peux vérifier, puis ma décision.](/notes/hermes-agent-perso/schema-question.svg)
+![Ma question, l’index du vault, la partie utile de la note, le modèle distant qui reçoit la question et ce contexte, une proposition que je peux vérifier, puis ma décision.](/notes/hermes-agent-perso/schema-question.jpg)
 
 Cette organisation a une autre conséquence que j’apprécie : je peux vérifier sur quoi repose une réponse. Une note dit qu’un choix a été fait à une certaine date ? On peut retourner à cette note. Une ancienne conversation contient seulement une suggestion ? L’agent ne devrait pas me la présenter comme une décision que j’ai prise. Il peut se tromper, bien sûr, mais il dispose au moins des documents nécessaires pour faire la différence.
 
