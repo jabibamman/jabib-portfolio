@@ -43,6 +43,8 @@ Je ne dirais donc pas que Colisd était « fini » en deux jours. Il était asse
 
 Pendant mon M1 à l'ESGI, j'ai travaillé en équipe sur Frakt, un projet de générateur de fractales distribué écrit en Rust. J'y ai surtout pris goût à l'architecture et aux bonnes pratiques. On écrivait et testait notre code, on le formatait, on faisait attention à la manière dont les différentes parties communiquaient.
 
+J'ai raconté ce travail plus en détail dans [ma note sur Frakt, de l'architecture à un bug de protocole](/fr/notes/rust-workspace-frakt).
+
 Quand j'ai lancé Colisd, je n'ai pas laissé ces habitudes de côté sous prétexte qu'un agent allait écrire du code. J'en ai fait des règles pour le projet.
 
 En Rust, il existe des raccourcis pratiques qui peuvent aussi faire échouer le programme brutalement si l'on n'a pas traité un cas d'erreur. Dans Colisd, les usages de `unwrap()`, `expect()` et `panic!` sont interdits dans le code. L'outil de contrôle vérifie cette règle. L'objectif n'est pas d'afficher une liste d'interdictions pour faire sérieux : c'est d'obliger le programme à traiter ses erreurs au lieu de laisser un colis mal formé provoquer une sortie brutale.
