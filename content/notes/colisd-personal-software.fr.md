@@ -1,7 +1,7 @@
 ---
 title: J'ai fait un logiciel pour suivre mes colis. L'agent l'a codé, mais les règles viennent de moi.
 summary: Colisd lit les mails d’expédition, conserve l’historique et signale les changements à Home Assistant. L’agent a pris en charge une bonne partie de l’implémentation et des tests.
-date: 2026-12-13
+date: 2026-12-15
 tags: [rust, agents, architecture, logiciel-personnel]
 image: /notes/colisd-personal-software/og.jpg
 published: true
