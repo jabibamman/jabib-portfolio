@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="t d">
+  <title id="t">Ce que fait Hermes, ce qu’un RAG ajouterait</title>
+  <desc id="d">Aujourd’hui, Hermes part de ma question, passe par l’index des projets et leurs alias, ouvre la note d’entrée et lit la section utile, puis l’envoie au modèle distant. Un RAG, que je n’ai pas installé, indexerait les notes en passages à tenir à jour et retrouverait ceux qui sont proches par le sens avant de les envoyer au modèle.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0a0a0a"/></marker>
+    <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3a3a3"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#0a0a0a}
+    .h{font-size:20px;font-weight:700}
+    .s{font-size:15px;fill:#525252}
+    .tag{font-size:14px;font-weight:700;letter-spacing:.08em;fill:#525252}
+    .box{fill:#fff;stroke:#0a0a0a;stroke-width:2}
+    .hl{fill:#eff6ff;stroke:#3b82f6;stroke-width:2.5}
+    .fut{fill:#fff;stroke:#a3a3a3;stroke-width:2;stroke-dasharray:7 6}
+    .ln{stroke:#0a0a0a;stroke-width:2;fill:none}
+    .lnm{stroke:#a3a3a3;stroke-width:2;stroke-dasharray:7 6;fill:none}
+  </style>
+  <rect width="640" height="640" fill="#fafafa"/>
+  <text x="36" y="50" class="tag">CE QUE FAIT HERMES</text>
+  <text x="356" y="50" class="tag">CE QU’UN RAG AJOUTERAIT</text>
+  <rect x="36" y="74" width="248" height="72" rx="12" class="box"/>
+  <text x="160" y="105" text-anchor="middle" class="h">Ma question</text>
+  <text x="160" y="129" text-anchor="middle" class="s">sur un projet</text>
+  <path d="M160 146V182" class="ln" marker-end="url(#a)"/>
+  <rect x="36" y="186" width="248" height="72" rx="12" class="hl"/>
+  <text x="160" y="217" text-anchor="middle" class="h">Index des projets</text>
+  <text x="160" y="241" text-anchor="middle" class="s">alias compris</text>
+  <path d="M160 258V294" class="ln" marker-end="url(#a)"/>
+  <rect x="36" y="298" width="248" height="72" rx="12" class="hl"/>
+  <text x="160" y="329" text-anchor="middle" class="h">Note d’entrée</text>
+  <text x="160" y="353" text-anchor="middle" class="s">on repère ses titres</text>
+  <path d="M160 370V406" class="ln" marker-end="url(#a)"/>
+  <rect x="36" y="410" width="248" height="72" rx="12" class="hl"/>
+  <text x="160" y="441" text-anchor="middle" class="h">Section utile</text>
+  <text x="160" y="465" text-anchor="middle" class="s">et seulement elle</text>
+  <path d="M160 482V518" class="ln" marker-end="url(#a)"/>
+  <rect x="36" y="522" width="248" height="72" rx="12" class="box"/>
+  <text x="160" y="553" text-anchor="middle" class="h">Modèle distant</text>
+  <text x="160" y="577" text-anchor="middle" class="s">question + section</text>
+  <rect x="356" y="74" width="248" height="72" rx="12" class="box"/>
+  <text x="480" y="105" text-anchor="middle" class="h">Ma question</text>
+  <text x="480" y="129" text-anchor="middle" class="s">la même</text>
+  <path d="M480 146V182" class="lnm" marker-end="url(#am)"/>
+  <rect x="356" y="186" width="248" height="72" rx="12" class="fut"/>
+  <text x="480" y="217" text-anchor="middle" class="h" style="fill:#525252">Index des passages</text>
+  <text x="480" y="241" text-anchor="middle" class="s">toutes les notes, à tenir à jour</text>
+  <path d="M480 258V294" class="lnm" marker-end="url(#am)"/>
+  <rect x="356" y="298" width="248" height="72" rx="12" class="fut"/>
+  <text x="480" y="329" text-anchor="middle" class="h" style="fill:#525252">Passages proches</text>
+  <text x="480" y="353" text-anchor="middle" class="s">par le sens, même autrement dit</text>
+  <path d="M480 370V518" class="lnm" marker-end="url(#am)"/>
+  <rect x="356" y="522" width="248" height="72" rx="12" class="box"/>
+  <text x="480" y="553" text-anchor="middle" class="h">Modèle distant</text>
+  <text x="480" y="577" text-anchor="middle" class="s">question + passages</text>
+</svg>
