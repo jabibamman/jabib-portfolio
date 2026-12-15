@@ -1,7 +1,7 @@
 ---
 title: J’ai voulu ajouter un RAG à mon agent. J’ai commencé par regarder ce qu’il ratait.
 summary: Avant de mettre en place un service de plus, j’ai repris quelques recherches qui s’étaient mal passées. Le résultat m’a fait changer l’ordre des travaux.
-date: 2026-12-15
+date: 2026-12-16
 tags: [hermes, rag, obsidian, recherche]
 image: /notes/hermes-rag/og.jpg
 published: true
