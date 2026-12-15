@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 627" width="1200" height="627">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a0a0a"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#0a0a0a}
+    .t{font-size:64px;font-weight:700;letter-spacing:-2px}
+    .st{font-size:26px;fill:#525252}
+    .h{font-size:23px;font-weight:700}
+    .s{font-size:17px;fill:#525252}
+    .tag{font-size:15px;font-weight:700;letter-spacing:.1em;fill:#525252}
+  </style>
+  <rect width="1200" height="627" fill="#fafafa"/>
+  <text x="64" y="104" class="t">Pas de RAG pour l’instant.</text>
+  <text x="64" y="152" class="st">Trois recherches que mon agent a ratées, et ce que j’ai changé.</text>
+
+  <text x="64" y="214" class="tag">LA RECHERCHE RATÉE</text>
+  <text x="652" y="214" class="tag">CE QUE J’AI CHANGÉ</text>
+
+  <!-- ligne 1 -->
+  <rect x="64" y="230" width="500" height="80" rx="14" fill="#fff" stroke="#0a0a0a" stroke-width="2.5"/>
+  <text x="88" y="264" class="h">Paperless</text>
+  <text x="88" y="291" class="s">une vieille archive passe avant la note récente</text>
+  <path d="M564 270H646" stroke="#0a0a0a" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="652" y="230" width="484" height="80" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+  <text x="676" y="264" class="h">Archives en dernier</text>
+  <text x="676" y="291" class="s">les notes actives d’abord</text>
+
+  <!-- ligne 2 -->
+  <rect x="64" y="326" width="500" height="80" rx="14" fill="#fff" stroke="#0a0a0a" stroke-width="2.5"/>
+  <text x="88" y="360" class="h">Break’y</text>
+  <text x="88" y="387" class="s">le projet a plusieurs noms, la recherche le rate</text>
+  <path d="M564 366H646" stroke="#0a0a0a" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="652" y="326" width="484" height="80" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+  <text x="676" y="360" class="h">Index des projets et alias</text>
+  <text x="676" y="387" class="s">puis lecture de la seule section utile</text>
+
+  <!-- ligne 3 -->
+  <rect x="64" y="422" width="500" height="80" rx="14" fill="#fff" stroke="#0a0a0a" stroke-width="2.5"/>
+  <text x="88" y="456" class="h">Kotation</text>
+  <text x="88" y="483" class="s">deux notes se contredisent</text>
+  <path d="M564 462H646" stroke="#0a0a0a" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="652" y="422" width="484" height="80" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+  <text x="676" y="456" class="h">Notes tenues à jour</text>
+  <text x="676" y="483" class="s">et les deux sources montrées en cas de doute</text>
+
+  <text x="64" y="572" style="font-size:20px;font-weight:700;fill:#525252">Hermes · notes de terrain 3</text>
+  <text x="1136" y="572" text-anchor="end" style="font-size:20px;font-weight:700;fill:#525252">jabib.dev</text>
+</svg>
