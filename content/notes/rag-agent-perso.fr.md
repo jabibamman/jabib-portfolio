@@ -21,6 +21,8 @@ Dans mon cas, ces documents seraient surtout les notes de mon vault Obsidian. Un
 
 Il faut éviter un raccourci : RAG n’est pas le nom d’un logiciel ni le synonyme obligatoire d’une base vectorielle. C’est une façon de combiner recherche et génération. La recherche peut s’appuyer sur les mots, sur le sens des passages, ou sur les deux. Mon agent fait déjà quelque chose qui ressemble à la version la plus simple de ce principe : il trouve des fichiers, en lit une partie et s’en sert pour répondre. Ce que j’envisageais d’ajouter, c’était un système dédié qui indexe les notes et retrouve automatiquement des passages proches de la question, même si les formulations diffèrent.
 
+![À gauche, ce que fait Hermes aujourd’hui : ma question, l’index des projets avec leurs alias, la note d’entrée, la section utile, puis le modèle distant. À droite, en pointillés, ce qu’un RAG ajouterait : un index de passages à tenir à jour et la recherche de passages proches par le sens.](/notes/rag-agent-perso/schema-avec-ou-sans-rag.svg)
+
 Ce système aurait un coût. Il faudrait choisir ce qu’on indexe, maintenir l’index quand une note change, gérer les anciennes versions et vérifier que les passages retrouvés sont ceux qu’il fallait. Un extrait qui ressemble beaucoup à la question peut quand même dater de deux ans, contredire une décision récente ou manquer le contexte qui change tout. Et si un modèle distant rédige la réponse, les extraits qu’on lui transmet ne deviennent pas locaux par magie sous prétexte que l’index est chez moi.
 
 ## Trois recherches qui m’ont fait douter
