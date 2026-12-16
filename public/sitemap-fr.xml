@@ -19,6 +19,14 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://jabib.dev/fr/notes/hermes-prompt-injection</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/notes/hermes-prompt-injection" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/fr/notes/hermes-prompt-injection" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://jabib.dev/fr/notes/rag-agent-perso</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/notes/rag-agent-perso" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/fr/notes/rag-agent-perso" />

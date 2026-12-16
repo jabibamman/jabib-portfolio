@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-labelledby="t d">
+  <title id="t">Un article peut donner des ordres à mon agent. J’ai regardé ce qu’il pouvait en faire.</title>
+  <desc id="d">Une page web fournit du contenu à Hermes. Les permissions limitent les actions que l’agent peut effectuer.</desc>
+  <rect width="1200" height="627" fill="#fafafa"/>
+  <rect x="72" y="72" width="56" height="6" rx="3" fill="#2563eb"/>
+  <g font-family="Liberation Sans" fill="#171717">
+    <text x="72" y="117" font-size="25" font-weight="bold" letter-spacing="3" fill="#1d4ed8">HERMES / 04</text>
+    <g font-size="54" font-weight="bold">
+      <text x="72" y="198">Un article peut donner des</text>
+      <text x="72" y="262">ordres à mon agent. J’ai regardé</text>
+      <text x="72" y="326">ce qu’il pouvait en faire.</text>
+    </g>
+    <rect x="72" y="392" width="292" height="86" rx="14" fill="#ffffff" stroke="#171717" stroke-width="2"/>
+    <rect x="454" y="392" width="292" height="86" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <rect x="836" y="392" width="292" height="86" rx="14" fill="#ffffff" stroke="#171717" stroke-width="2"/>
+    <path d="M 382 433 H 421 V 425 L 436 435 L 421 445 V 437 H 382 Z" fill="#171717"/>
+    <path d="M 764 433 H 803 V 425 L 818 435 L 803 445 V 437 H 764 Z" fill="#171717"/>
+    <g font-size="27" font-weight="bold" text-anchor="middle">
+      <text x="218" y="445">Page web</text>
+      <text x="600" y="445" fill="#1e3a8a">Hermes</text>
+      <text x="982" y="445">Actions autorisées</text>
+    </g>
+    <path d="M72 523h1056" stroke="#d4d4d4"/>
+    <text x="72" y="570" font-size="25" font-weight="bold">jabib.dev</text>
+  </g>
+</svg>
