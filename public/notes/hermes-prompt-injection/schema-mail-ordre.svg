@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-labelledby="t d">
+<title id="t">Une phrase d’un mail prise pour un ordre : deux conséquences</title>
+<desc id="d">On demande à l’agent de résumer un mail. Il prend une phrase du mail pour un ordre. S’il peut seulement me répondre, je reçois un résumé trompeur. S’il peut aussi envoyer un mail, l’expéditeur reçoit une confirmation en mon nom, sans mon accord.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a0a0a"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b82f6"/></marker>
+</defs>
+<style>text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#0a0a0a}.h{font-size:21px;font-weight:700}.m{font-size:18px;font-weight:700}.s{font-size:15px;fill:#525252}.o{font-size:17px}.tag{font-size:13px;font-weight:700;letter-spacing:.08em;fill:#525252}</style>
+<rect width="640" height="760" fill="#fafafa"/>
+
+<!-- périmètre : chez moi -->
+<path d="M20 20H620V476H320V724H20Z" fill="none" stroke="#a3a3a3" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="604" y="42" text-anchor="end" class="tag">CHEZ MOI</text>
+
+<!-- tâche -->
+<rect x="40" y="56" width="560" height="92" rx="12" fill="#fff" stroke="#0a0a0a" stroke-width="2"/>
+<rect x="64" y="82" width="58" height="40" rx="4" fill="#fff" stroke="#0a0a0a" stroke-width="2"/>
+<path d="M64 84L93 106L122 84" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linejoin="round"/>
+<text x="146" y="94" class="s">Tâche demandée :</text>
+<text x="146" y="124" class="h">résumer ce mail</text>
+
+<path d="M320 148V181" stroke="#0a0a0a" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- point de bascule -->
+<rect x="40" y="184" width="560" height="76" rx="12" fill="#0a0a0a"/>
+<text x="320" y="216" text-anchor="middle" class="m" style="fill:#fff">L’agent prend une phrase du mail</text>
+<text x="320" y="242" text-anchor="middle" class="m" style="fill:#fff">pour un ordre</text>
+
+<!-- embranchement -->
+<path d="M320 260V300" stroke="#0a0a0a" stroke-width="2"/>
+<circle cx="320" cy="302" r="6" fill="#0a0a0a"/>
+<path d="M320 302H175V349" fill="none" stroke="#0a0a0a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M320 302H465V349" fill="none" stroke="#3b82f6" stroke-width="3" marker-end="url(#b)"/>
+
+<!-- branche 1 -->
+<rect x="40" y="352" width="270" height="84" rx="12" fill="#fff" stroke="#0a0a0a" stroke-width="2"/>
+<text x="175" y="388" text-anchor="middle" class="m">L’agent peut</text>
+<text x="175" y="412" text-anchor="middle" class="m">seulement me répondre</text>
+
+<!-- branche 2 -->
+<rect x="330" y="352" width="270" height="84" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="465" y="388" text-anchor="middle" class="m">L’agent peut aussi</text>
+<text x="465" y="412" text-anchor="middle" class="m">envoyer un mail</text>
+
+<!-- retour vers moi -->
+<path d="M175 436V515" stroke="#0a0a0a" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="175" cy="554" r="34" fill="#fff" stroke="#0a0a0a" stroke-width="2"/>
+<circle cx="175" cy="543" r="10" fill="#0a0a0a"/>
+<path d="M156 574a19 17 0 0 1 38 0z" fill="#0a0a0a"/>
+<text x="175" y="610" text-anchor="middle" class="tag">MOI</text>
+<text x="175" y="648" text-anchor="middle" class="o">Je reçois un</text>
+<text x="175" y="672" text-anchor="middle" class="o">résumé trompeur.</text>
+
+<!-- départ vers l'expéditeur -->
+<path d="M465 436V515" stroke="#3b82f6" stroke-width="3" marker-end="url(#b)"/>
+<rect x="449" y="478" width="32" height="22" rx="3" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<path d="M449 480L465 492L481 480" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="465" cy="554" r="34" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="465" cy="543" r="10" fill="#3b82f6"/>
+<path d="M446 574a19 17 0 0 1 38 0z" fill="#3b82f6"/>
+<text x="465" y="610" text-anchor="middle" class="tag" style="fill:#3b82f6">EXPÉDITEUR</text>
+<text x="465" y="648" text-anchor="middle" class="o">L’expéditeur reçoit une</text>
+<text x="465" y="672" text-anchor="middle" class="o">confirmation en mon nom,</text>
+<text x="465" y="696" text-anchor="middle" class="o" style="font-weight:700">sans mon accord.</text>
+</svg>
