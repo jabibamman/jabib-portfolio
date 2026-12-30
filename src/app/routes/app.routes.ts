@@ -7,14 +7,17 @@ const mainRoutes: Routes = [
   {
     path: '',
     component: LandingComponent,
+    data: { seo: 'home' },
   },
   {
     path: 'wip',
     component: WipComponent,
+    data: { seo: 'wip' },
   },
   {
     path: 'mentions-legales',
     component: LegalNoticeComponent,
+    data: { seo: 'legal' },
   },
   {
     path: 'notes/:slug',
@@ -52,5 +55,6 @@ export const appRoutes: Routes = [
   {
     path: '**',
     component: WipComponent,
+    data: { seo: 'notFound' },
   },
 ];

@@ -1,85 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  <url>
-    <loc>https://jabib.dev/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/" />
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://jabib.dev/sitemap-fr.xml</loc>
     <lastmod>2026-08-22</lastmod>
-    <priority>1.00</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://jabib.dev/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/" />
+  </sitemap>
+  <sitemap>
+    <loc>https://jabib.dev/sitemap-en.xml</loc>
     <lastmod>2026-08-22</lastmod>
-    <priority>1.00</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://jabib.dev/en/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/" />
-    <lastmod>2026-08-22</lastmod>
-    <priority>1.00</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://jabib.dev/fr/mentions-legales</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/mentions-legales" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/mentions-legales" />
-    <lastmod>2026-08-22</lastmod>
-    <priority>0.30</priority>
-    <changefreq>yearly</changefreq>
-  </url>
-  <url>
-    <loc>https://jabib.dev/en/mentions-legales</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/mentions-legales" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/mentions-legales" />
-    <lastmod>2026-08-22</lastmod>
-    <priority>0.30</priority>
-    <changefreq>yearly</changefreq>
-  </url>
-  <url>
-    <loc>https://jabib.dev/fr/notes/upstra-screaming-hexagonal</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/notes/upstra-screaming-hexagonal" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/notes/upstra-screaming-hexagonal" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/fr/notes/upstra-screaming-hexagonal" />
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.60</priority>
-  </url>
-  <url>
-    <loc>https://jabib.dev/en/notes/upstra-screaming-hexagonal</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/notes/upstra-screaming-hexagonal" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/notes/upstra-screaming-hexagonal" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/fr/notes/upstra-screaming-hexagonal" />
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.60</priority>
-  </url>
-  <url>
-    <loc>https://jabib.dev/fr/notes/rust-workspace-frakt</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/notes/rust-workspace-frakt" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/notes/rust-workspace-frakt" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/fr/notes/rust-workspace-frakt" />
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.60</priority>
-  </url>
-  <url>
-    <loc>https://jabib.dev/en/notes/rust-workspace-frakt</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jabib.dev/fr/notes/rust-workspace-frakt" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://jabib.dev/en/notes/rust-workspace-frakt" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jabib.dev/fr/notes/rust-workspace-frakt" />
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.60</priority>
-  </url>
-</urlset>
+  </sitemap>
+</sitemapindex>

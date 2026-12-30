@@ -1,4 +1,4 @@
-import { Injectable, Inject, LOCALE_ID, PLATFORM_ID } from '@angular/core';
+import { Injectable, Inject, PLATFORM_ID } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable, BehaviorSubject } from 'rxjs';
 import { map } from 'rxjs/operators';
@@ -20,7 +20,6 @@ export class TranslationService {
   constructor(
     private http: HttpClient,
     private router: Router,
-    @Inject(LOCALE_ID) locale: string,
     @Inject(PLATFORM_ID) private platformId: Object,
     @Inject(DOCUMENT) private document: Document,
     private translationLoader: TranslationLoaderService
@@ -29,9 +28,9 @@ export class TranslationService {
 
     if (isPlatformBrowser(this.platformId) && typeof localStorage !== 'undefined') {
       const savedLang = localStorage.getItem('preferredLanguage');
-      this.currentLocale = urlLocale || savedLang || locale || 'fr';
+      this.currentLocale = urlLocale || (savedLang === 'en' ? 'en' : 'fr');
     } else {
-      this.currentLocale = urlLocale || locale || 'fr';
+      this.currentLocale = urlLocale || 'fr';
     }
     this.currentLocaleSubject.next(this.currentLocale);
 
@@ -63,8 +62,8 @@ export class TranslationService {
     const href = this.document.location?.href;
     if (!href) return null;
     const path = new URL(href, 'http://localhost').pathname;
-    if (path.startsWith('/fr')) return 'fr';
-    if (path.startsWith('/en')) return 'en';
+    if (/^\/fr(\/|$)/.test(path)) return 'fr';
+    if (/^\/en(\/|$)/.test(path)) return 'en';
     return null;
   }
 

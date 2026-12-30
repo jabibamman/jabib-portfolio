@@ -1,11 +1,11 @@
-import { Component, Inject } from '@angular/core';
-import { CommonModule, DOCUMENT } from '@angular/common';
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { Meta, Title } from '@angular/platform-browser';
 import { Observable, combineLatest } from 'rxjs';
-import { map, tap } from 'rxjs/operators';
+import { map } from 'rxjs/operators';
 import { LanguageSwitcherComponent } from '../../../../core/components/language-switcher.component';
 import { TranslatePipe } from '../../../../core/pipes/translate.pipe';
+import { SeoService } from '../../../../core/services/seo.service';
 import { ThemeService } from '../../../../core/services/theme.service';
 import { TranslationService } from '../../../../core/services/translation.service';
 import { NoteMeta } from '../../models/note.model';
@@ -31,22 +31,20 @@ export class NoteDetailComponent {
     route: ActivatedRoute,
     private translationService: TranslationService,
     private notesService: NotesService,
-    private title: Title,
-    private meta: Meta,
-    @Inject(DOCUMENT) private document: Document,
+    private seo: SeoService,
     public theme: ThemeService
   ) {
     this.view$ = combineLatest([route.paramMap, translationService.currentLang$]).pipe(
       map(([params, locale]) => {
         const note = notesService.find(params.get('slug') ?? '', locale);
+        this.updateSeo(note, locale);
         if (!note) return null;
         return {
           note,
           html: NOTES_CONTENT[`${note.locale}/${note.slug}`] ?? '',
           displayDate: formatNoteDate(note.date, locale),
         };
-      }),
-      tap(view => view && this.updateMeta(view.note))
+      })
     );
   }
 
@@ -54,45 +52,20 @@ export class NoteDetailComponent {
     return `/${this.translationService.currentLang}`;
   }
 
-  private updateMeta(note: NoteMeta): void {
-    const pageTitle = `${note.title} | James ABIB`;
-    this.title.setTitle(pageTitle);
-    this.meta.updateTag({ name: 'description', content: note.summary });
-    this.meta.updateTag({ property: 'og:title', content: pageTitle });
-    this.meta.updateTag({ property: 'og:description', content: note.summary });
-    this.meta.updateTag({ property: 'og:type', content: 'article' });
-    if (note.image) {
-      const image = `https://jabib.dev${note.image}`;
-      this.meta.updateTag({ property: 'og:image', content: image });
-      this.meta.updateTag({ property: 'og:image:width', content: '1200' });
-      this.meta.updateTag({ property: 'og:image:height', content: '627' });
-      this.meta.updateTag({ property: 'twitter:image', content: image });
+  private updateSeo(note: NoteMeta | undefined, locale: string): void {
+    if (!note) {
+      this.seo.setNotFound(locale);
+      return;
     }
-    this.updateLinks(note);
-  }
-
-  // index.html hardcodes the home page as canonical and alternate; override it for this note.
-  private updateLinks(note: NoteMeta): void {
-    const base = 'https://jabib.dev';
-    const url = (locale: string) => `${base}/${locale}/notes/${note.slug}`;
-    const head = this.document.head;
-
-    head
-      .querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang]')
-      .forEach(el => el.remove());
-
-    const addLink = (rel: string, href: string, hreflang?: string) => {
-      const link = this.document.createElement('link');
-      link.setAttribute('rel', rel);
-      if (hreflang) link.setAttribute('hreflang', hreflang);
-      link.setAttribute('href', href);
-      head.appendChild(link);
-    };
-
-    const locales = this.notesService.locales(note.slug);
-    addLink('canonical', url(note.locale));
-    locales.forEach(locale => addLink('alternate', url(locale), locale));
-    addLink('alternate', url(locales.includes('fr') ? 'fr' : locales[0]), 'x-default');
-    this.meta.updateTag({ property: 'og:url', content: url(note.locale) });
+    // An untranslated note is shown under both locales: its canonical is the real version.
+    this.seo.setPage({
+      title: `${note.title} | James ABIB`,
+      description: note.summary,
+      locale: note.locale,
+      locales: this.notesService.locales(note.slug),
+      path: `/notes/${note.slug}`,
+      type: 'article',
+      ...(note.image ? { image: note.image, imageHeight: '627' } : {}),
+    });
   }
 }
