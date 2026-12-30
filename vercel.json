@@ -1,6 +1,13 @@
 {
   "version": 2,
   "name": "jabib-portfolio",
+  "redirects": [
+    { "source": "/", "destination": "/fr/", "permanent": true },
+    { "source": "/index.html", "destination": "/fr/", "permanent": true },
+    { "source": "/mentions-legales", "destination": "/fr/mentions-legales", "permanent": true },
+    { "source": "/en-US/:path*", "destination": "/en/:path*", "permanent": true },
+    { "source": "/fr-FR/:path*", "destination": "/fr/:path*", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

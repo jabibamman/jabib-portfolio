@@ -4,6 +4,7 @@ import express from 'express';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
 import bootstrap from './src/main.server';
+import { SERVER_RESPONSE } from './src/app/core/services/seo.service';
 
 export function app(): express.Express {
   const server = express();
@@ -25,6 +26,7 @@ export function app(): express.Express {
     express.static(browserDistFolder, {
       maxAge: '1y',
       index: false,
+      redirect: false,
     })
   );
 
@@ -37,7 +39,10 @@ export function app(): express.Express {
         documentFilePath: indexHtml,
         url: `${protocol}://${headers.host}${originalUrl}`,
         publicPath: browserDistFolder,
-        providers: [{ provide: APP_BASE_HREF, useValue: baseUrl }],
+        providers: [
+          { provide: APP_BASE_HREF, useValue: baseUrl },
+          { provide: SERVER_RESPONSE, useValue: res },
+        ],
       })
       .then(html => res.send(html))
       .catch(err => next(err));

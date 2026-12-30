@@ -1,5 +1,5 @@
 import { Injectable, Inject, PLATFORM_ID } from '@angular/core';
-import { isPlatformBrowser } from '@angular/common';
+import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { Router } from '@angular/router';
 import { TranslationService } from './translation.service';
 
@@ -13,15 +13,18 @@ export class LocaleRoutingService {
   constructor(
     private router: Router,
     private translationService: TranslationService,
-    @Inject(PLATFORM_ID) private platformId: Object
+    @Inject(PLATFORM_ID) private platformId: Object,
+    @Inject(DOCUMENT) private document: Document
   ) {}
 
   /**
    * Get current locale from URL path
    */
   getCurrentLocale(): string {
-    if (isPlatformBrowser(this.platformId)) {
-      const path = window.location.pathname;
+    // DOCUMENT.location is also set during SSR/prerender, unlike window.
+    const href = this.document.location?.href;
+    if (href) {
+      const path = new URL(href, 'http://localhost').pathname;
       for (const locale of this.supportedLocales) {
         if (path.startsWith(`/${locale}/`) || path === `/${locale}`) {
           return locale;
